@@ -33,7 +33,7 @@ const modelsDirectory = resolve(dirname(fileURLToPath(import.meta.url)), "../mod
 const styles = [
   ":root {\r",
   "  color-scheme: light;\r",
-  "  font-family: \"Segoe UI\", Arial, sans-serif;\r",
+  "  font-family: Verdana, Calibri, Arial, sans-serif;\r",
   "  color: #1d2c3d;\r",
   "  background: #f1f7fd;\r",
   "  font-synthesis: none;\r",
@@ -75,7 +75,7 @@ const styles = [
   "  align-items: center;\r",
   "  gap: 10px;\r",
   "  color: #20364d;\r",
-  "  font: 800 17px \"Segoe UI\", Arial, sans-serif;\r",
+  "  font: 800 17px Verdana, Calibri, Arial, sans-serif;\r",
   "  letter-spacing: -.7px;\r",
   "  text-decoration: none;\r",
   "}\r",
@@ -88,7 +88,7 @@ const styles = [
   "  border-radius: 9px;\r",
   "  color: #f5f9fe;\r",
   "  background: var(--blue);\r",
-  "  font: 800 21px \"Segoe UI\", Arial, sans-serif;\r",
+  "  font: 800 21px Verdana, Calibri, Arial, sans-serif;\r",
   "}\r",
   "\r",
   ".brand-light { color: #8392a1; font-weight: 500; }\r",
@@ -113,14 +113,14 @@ const styles = [
   ".eyebrow {\r",
   "  margin: 0 0 15px;\r",
   "  color: #5986b0;\r",
-  "  font: 500 10px Consolas, monospace;\r",
+  "  font: 500 10px Verdana, Calibri, Arial, sans-serif;\r",
   "  letter-spacing: 1.7px;\r",
   "}\r",
   "\r",
   "h1 {\r",
   "  margin: 0;\r",
   "  color: #1e3145;\r",
-  "  font: 700 clamp(42px, 7vw, 61px)/1.07 \"Segoe UI\", Arial, sans-serif;\r",
+  "  font: 700 clamp(42px, 7vw, 61px)/1.07 Verdana, Calibri, Arial, sans-serif;\r",
   "  letter-spacing: -3.4px;\r",
   "}\r",
   "\r",
@@ -173,7 +173,7 @@ const styles = [
   ".capture-option span { display: grid; gap: 3px; }\r",
   ".capture-option strong { font-size: 11px; font-weight: 600; }\r",
   ".capture-option small { color: #8a98a8; font-size: 10px; line-height: 1.4; }\r",
-  ".recording-time { margin-top: 15px; color: #354c64; font: 500 24px Consolas, monospace; font-variant-numeric: tabular-nums; }\r",
+  ".recording-time { margin-top: 15px; color: #354c64; font: 500 24px Verdana, Calibri, Arial, sans-serif; font-variant-numeric: tabular-nums; }\r",
   "\r",
   ".recording-visual {\r",
   "  display: flex;\r",
@@ -235,7 +235,7 @@ const styles = [
   ".progress-text { min-width: 0; flex: 1; }\r",
   ".progress-label { margin: 0; color: #344a61; font-size: 13px; font-weight: 600; }\r",
   ".progress-detail { margin: 4px 0 0; overflow: hidden; color: #8998a8; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }\r",
-  ".progress-percent { color: #5d82a6; font: 11px Consolas, monospace; }\r",
+  ".progress-percent { color: #5d82a6; font: 11px Verdana, Calibri, Arial, sans-serif; }\r",
   ".progress-track { height: 4px; margin-top: 15px; overflow: hidden; border-radius: 9px; background: #e7edf4; }\r",
   ".progress-fill { width: 0; height: 100%; border-radius: inherit; background: #5793c7; transition: width .25s ease; }\r",
   ".spinner { width: 15px; height: 15px; border: 2px solid #cfe0ef; border-top-color: #4c87b8; border-radius: 50%; animation: spin .8s linear infinite; }\r",
@@ -243,7 +243,7 @@ const styles = [
   "\r",
   ".result-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }\r",
   ".result-heading .eyebrow { margin-bottom: 5px; }\r",
-  "h2 { margin: 0; color: #2c435a; font: 700 20px \"Segoe UI\", Arial, sans-serif; letter-spacing: -.5px; }\r",
+  "h2 { margin: 0; color: #2c435a; font: 700 20px Verdana, Calibri, Arial, sans-serif; letter-spacing: -.5px; }\r",
   ".copy-button { padding: 8px 10px; border: 1px solid #dce7f1; border-radius: 7px; color: #527b9f; background: white; cursor: pointer; font-size: 11px; font-weight: 600; }\r",
   ".copy-button:hover { border-color: #a9c7e1; }\r",
   ".transcript { display: grid; gap: 10px; margin-top: 14px; }\r",
@@ -255,7 +255,7 @@ const styles = [
   ".speaker-input-list { display: grid; gap: 7px; margin-top: 12px; }\r",
   ".speaker-input-row { display: grid; grid-template-columns: 90px minmax(0, 1fr); align-items: center; gap: 7px; }\r",
   ".speaker-number { color: #61778c; font-size: 11px; }\r",
-  ".speaker-input { min-width: 0; padding: 8px 10px; border: 1px solid #dce7f1; border-radius: 7px; color: #354b61; background: white; font: 12px \"Segoe UI\", Arial, sans-serif; }\r",
+  ".speaker-input { min-width: 0; padding: 8px 10px; border: 1px solid #dce7f1; border-radius: 7px; color: #354b61; background: white; font: 12px Verdana, Calibri, Arial, sans-serif; }\r",
   ".document-input-row { position: relative; display: flex; align-items: center; gap: 8px; margin-top: 12px; }\r",
   ".document-file-input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }\r",
   ".document-pick-button { display: inline-flex; min-height: 36px; align-items: center; padding: 8px 12px; border: 1px solid #dce7f1; border-radius: 7px; color: #527b9f; background: white; cursor: pointer; font-size: 11px; font-weight: 600; }\r",
@@ -265,7 +265,7 @@ const styles = [
   ".result-actions { display: flex; flex-wrap: wrap; gap: 7px; }\r",
   ".context-preview { margin-top: 14px; padding: 12px; border: 1px solid #e3ebf3; border-radius: 8px; color: #52677b; background: white; font-size: 11px; }\r",
   ".context-preview summary { cursor: pointer; font-weight: 600; }\r",
-  ".context-preview pre { max-height: 360px; margin: 10px 0 0; overflow: auto; color: #354b61; font: 11px/1.6 Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }\r",
+  ".context-preview pre { max-height: 360px; margin: 10px 0 0; overflow: auto; color: #354b61; font: 11px/1.6 Verdana, Calibri, Arial, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; }\r",
   ".speaker-turn { padding: 12px 14px; border: 1px solid #e3ebf3; border-left: 3px solid #7daed5; border-radius: 9px; background: #fbfdff; }\r",
   ".speaker-turn-0 { border-left-color: #6ea2cf; }\r",
   ".speaker-turn-1 { border-left-color: #73ad9f; }\r",
@@ -273,9 +273,9 @@ const styles = [
   ".speaker-turn-3 { border-left-color: #a48bc7; }\r",
   ".speaker-turn-unknown { border-left-color: #a8b2bc; }\r",
   ".speaker-turn-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 8px; }\r",
-  ".turn-time { color: #8797a7; font: 10px Consolas, monospace; white-space: nowrap; }\r",
+  ".turn-time { color: #8797a7; font: 10px Verdana, Calibri, Arial, sans-serif; white-space: nowrap; }\r",
   ".sentence-row { display: grid; grid-template-columns: 102px minmax(0, 1fr); align-items: baseline; gap: 12px; padding-top: 7px; }\r",
-  ".word-time { padding-top: 2px; color: #8797a7; font: 10px Consolas, monospace; }\r",
+  ".word-time { padding-top: 2px; color: #8797a7; font: 10px Verdana, Calibri, Arial, sans-serif; }\r",
   ".word-text { margin: 0; color: #354b61; font-size: 13px; line-height: 1.6; }\r",
   ".sentence-edit { display: block; width: 100%; min-height: 48px; margin-top: 5px; padding: 5px 7px; border: 1px solid transparent; border-radius: 6px; color: inherit; background: transparent; font: inherit; line-height: inherit; resize: vertical; }\r",
   ".sentence-edit:focus { border-color: #b7cfe4; outline: 2px solid #e7f1fb; background: white; }\r",
@@ -310,7 +310,7 @@ const styles = [
   "}\r",
   String.raw`
   :root {
-    font-family: Aptos, Verdana, Calibri, Arial, sans-serif;
+    font-family: Verdana, Calibri, Arial, sans-serif;
     color: #111;
     background: #f3f3f3;
     --blue: #154273;
@@ -321,7 +321,7 @@ const styles = [
   }
 
   body { background: #f3f3f3; }
-  button, input, select, textarea { font-family: Aptos, Verdana, Calibri, Arial, sans-serif; }
+  button, input, select, textarea { font-family: Verdana, Calibri, Arial, sans-serif; }
   .shell { width: min(100% - 48px, 960px); }
   .topbar {
     padding: 17px 20px;
@@ -330,16 +330,16 @@ const styles = [
     color: white;
     background: #154273;
   }
-  .brand { color: white; font-family: Aptos, Verdana, Calibri, Arial, sans-serif; }
+  .brand { color: white; font-family: Verdana, Calibri, Arial, sans-serif; }
   .brand-mark { border-radius: 3px 8px 8px 8px; color: #154273; background: #76d2b6; }
   .brand-light { color: #8fcae7; }
   .local-badge { border-color: rgba(255,255,255,.55); color: white; background: transparent; }
   .live-dot { background: #76d2b6; }
   .intro { padding: 46px 0 28px; }
-  .eyebrow { color: #154273; font-family: Aptos, Verdana, Calibri, Arial, sans-serif; font-weight: 700; }
+  .eyebrow { color: #154273; font-family: Verdana, Calibri, Arial, sans-serif; font-weight: 700; }
   h1 {
     color: #154273;
-    font-family: Aptos, Verdana, Calibri, Arial, sans-serif;
+    font-family: Verdana, Calibri, Arial, sans-serif;
     font-size: clamp(36px, 6vw, 52px);
     letter-spacing: -1.5px;
   }
@@ -358,7 +358,7 @@ const styles = [
     background: white;
   }
   .setup-card { border-top: 3px solid #154273; }
-  h2, .setup-card-heading h2 { color: #154273; font-family: Aptos, Verdana, Calibri, Arial, sans-serif; }
+  h2, .setup-card-heading h2 { color: #154273; font-family: Verdana, Calibri, Arial, sans-serif; }
   .setup-card-heading p, .recording-hint, .capture-option small,
   .progress-detail, .result-meta, .document-status, footer { color: #535353; }
   .setup-action-button, .copy-button, .document-pick-button {
@@ -377,7 +377,7 @@ const styles = [
     border-radius: 3px 6px 6px 6px;
     color: #111;
     background-color: white;
-    font-family: Aptos, Verdana, Calibri, Arial, sans-serif;
+    font-family: Verdana, Calibri, Arial, sans-serif;
   }
   .speaker-input:focus, .sentence-edit:focus {
     border-color: #154273;
@@ -821,7 +821,7 @@ const styles = [
   .topic-item.is-aangeraakt .topic-marker { border-color: #e17000; color: #9c4d00; background: #fff4e8; }
   .topic-item.is-besproken .topic-marker { border-color: #154273; color: white; background: #154273; }
   .topic-meta { margin: 5px 0 0; color: #353535; font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
-  .topic-state-select { min-height: 30px; padding: 4px 8px; border: 1px solid #cccccc; border-radius: 3px 8px 8px 8px; color: #111; background: white; cursor: pointer; font: 600 11.5px "Segoe UI", Arial, sans-serif; }
+  .topic-state-select { min-height: 30px; padding: 4px 8px; border: 1px solid #cccccc; border-radius: 3px 8px 8px 8px; color: #111; background: white; cursor: pointer; font: 600 11.5px Verdana, Calibri, Arial, sans-serif; }
   .topic-state-select:focus-visible { outline: 3px solid #8fcae7; outline-offset: 1px; }
   .topic-item.is-aangeraakt .topic-state-select { border-color: #e17000; color: #9c4d00; background: #fff4e8; }
   .topic-item.is-besproken .topic-state-select { border-color: #8fcae7; color: #154273; background: #8fcae7; }
@@ -872,7 +872,7 @@ const styles = [
   .usecase-icon { width: 26px; height: 26px; color: #154273; }
   .usecase-copy { min-width: 0; }
   .usecase-copy .section-description { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .usecase-preview { max-height: 260px; margin: 12px 0 0; padding: 10px 12px; overflow: auto; border: 1px solid #cccccc; border-radius: 3px 8px 8px 8px; color: #111; background: #f7f7f7; font: 11px/1.6 Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .usecase-preview { max-height: 260px; margin: 12px 0 0; padding: 10px 12px; overflow: auto; border: 1px solid #cccccc; border-radius: 3px 8px 8px 8px; color: #111; background: #f7f7f7; font: 11px/1.6 Verdana, Calibri, Arial, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; }
 
   .download-card { display: flex; grid-column: 2; grid-row: 1 / span 2; min-height: 0; flex-direction: column; padding: 15px 20px 14px; }
   .download-options { display: grid; gap: 9px; margin: 14px 0 0; padding: 0; border: 0; }
@@ -886,10 +886,9 @@ const styles = [
   .download-option strong { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: #154273; font-size: 14px; }
   .download-option small { color: #111; font-size: 11.5px; line-height: 1.4; }
   .option-tag { padding: 2px 7px; border-radius: 3px 6px 6px 6px; color: #154273; background: #8fcae7; font-size: 10.5px; font-style: normal; }
-  .download-summary { display: grid; gap: 4px; margin-top: 14px; padding: 11px 14px; border-radius: 3px 9px 9px 9px; color: #111; background: #f3f3f3; font-size: 12px; overflow-wrap: anywhere; }
-  .download-summary strong { color: #154273; }
+  .review-confirm { margin-top: 14px; }
   .download-button { display: flex; min-height: 48px; justify-content: center; align-items: center; gap: 12px; margin-top: auto; padding: 10px 18px; border: 0; border-radius: 3px 10px 10px 10px; color: white; background: #154273; cursor: pointer; font-size: 16px; font-weight: 700; }
-  .download-summary { margin-bottom: 16px; }
+  .review-confirm { margin-bottom: 16px; }
   .download-button svg { width: 20px; height: 20px; }
   .download-button:not(:disabled):hover { background: #10365f; }
   .download-button:focus-visible { outline: 3px solid #8fcae7; outline-offset: 2px; }
@@ -904,7 +903,7 @@ const styles = [
     .delete-workshop-button { min-height: 34px; margin-top: 8px; padding: 5px 12px; font-size: 13px; }
     .download-options legend { margin-bottom: 5px; }
     .download-option small { font-size: 11px; }
-    .download-summary { margin-bottom: 10px; }
+    .review-confirm { margin-bottom: 10px; }
     .download-note { margin-top: 6px; }
   }
   @media (min-width: 761px) and (max-height: 680px) {
@@ -915,7 +914,7 @@ const styles = [
     .download-option { padding: 5px 10px; }
     .download-option:has(input:checked) { padding: 4px 9px; }
     .download-option strong { font-size: 13px; }
-    .download-summary { margin-top: 6px; padding: 6px 10px; }
+    .review-confirm { margin-top: 6px; }
     .download-button { min-height: 36px; font-size: 14px; }
     .delete-workshop-button { min-height: 30px; margin-top: 4px; }
     .download-note { margin-top: 3px; }
@@ -932,7 +931,7 @@ const styles = [
     .download-options { margin-top: 8px; gap: 6px; }
     .download-option { padding: 7px 12px; }
     .download-option:has(input:checked) { padding: 6px 11px; }
-    .download-summary { margin-top: 10px; padding: 8px 12px; }
+    .review-confirm { margin-top: 10px; }
     .download-button { min-height: 40px; }
   }
 
@@ -991,7 +990,7 @@ const styles = [
   .conversations-card:has(~ .usecase-card[hidden]) { grid-row: 1 / span 2; }
   /* Knoppen: zelfde maat, de vrije ruimte gelijk verdeeld boven de downloadknop en onder Verwijderen. */
   .download-card { padding-bottom: 16px; }
-  .download-summary { margin-bottom: 16px; }
+  .review-confirm { margin-bottom: 16px; }
   .download-button, .delete-workshop-button { min-height: 44px; padding: 10px 18px; }
   .download-button { margin-top: auto; }
   .download-note { margin: 10px 0 0; }
@@ -1004,7 +1003,7 @@ const styles = [
     .page-header { margin-bottom: 10px; padding-top: 0; padding-bottom: 0; }
     footer { padding: 12px 0 16px; }
     .download-card { padding-bottom: 10px; }
-    .download-summary { margin-bottom: 10px; }
+    .review-confirm { margin-bottom: 10px; }
     .download-button, .delete-workshop-button { min-height: 38px; padding: 7px 16px; }
     .download-note { margin-top: 6px; }
     .delete-workshop-button { margin-top: 6px; }
@@ -1012,7 +1011,7 @@ const styles = [
   @media (min-width: 761px) and (max-height: 680px) {
     footer { padding: 8px 0 11px; }
     .download-card { padding-bottom: 6px; }
-    .download-summary { margin-bottom: 6px; }
+    .review-confirm { margin-bottom: 6px; }
     .download-button, .delete-workshop-button { min-height: 32px; padding: 5px 14px; }
     .download-note { margin-top: 4px; }
     .delete-workshop-button { margin-top: 4px; }
@@ -1022,7 +1021,7 @@ const styles = [
     .download-options { margin-top: 10px; gap: 7px; }
     .download-option { padding: 8px 12px; }
     .download-option:has(input:checked) { padding: 7px 11px; }
-    .download-summary { margin-top: 10px; padding: 8px 12px; }
+    .review-confirm { margin-top: 10px; }
   }
   @media (max-width: 760px) {
     .page-header { padding-right: max(24px, calc(50vw - 720px)); }
@@ -1988,7 +1987,7 @@ const includeUsecase = document.querySelector("#include-usecase");
 const toggleUsecasePreview = document.querySelector("#toggle-usecase-preview");
 const usecasePreview = document.querySelector("#usecase-preview");
 const downloadSelection = document.querySelector("#download-selection");
-const downloadSummaryFiles = document.querySelector("#download-summary-files");
+const reviewConfirmed = document.querySelector("#review-confirmed");
 const downloadFilesButton = document.querySelector("#download-files");
 const downloadButtonLabel = document.querySelector("#download-button-label");
 const separateOption = document.querySelector('input[name="download-split"][value="separate"]');
@@ -2850,9 +2849,6 @@ function updateDownloadPanel() {
   selectAllConversations.indeterminate = count > 0 && count < conversations.length;
   separateOption.disabled = !(count && hasUsecase);
   const files = plannedFiles();
-  downloadSummaryFiles.textContent = files.length
-    ? files.map((file) => file.name).join(", ") + " · " + files.length + (files.length === 1 ? " bestand" : " bestanden")
-    : "Selecteer minstens één onderdeel.";
   downloadFilesButton.disabled = !transcriptReady || isDownloading || files.length === 0;
   if (!isDownloading) downloadButtonLabel.textContent = transcriptReady ? "Downloaden" : "Transcriptie wordt gemaakt...";
 }
@@ -2862,6 +2858,13 @@ function headerBlocks(subtitle) {
   details.push("Duur opname: " + formatClock(recordingElapsedSeconds()));
   if (speakerNames.length) details.push("Rollen: " + speakerNames.join(", "));
   return [{ type: "h1", text: workshopTitle + subtitle }, { type: "meta", text: details.join(" · ") }];
+}
+
+// Verantwoording bovenaan elk bestand: altijd de AI-melding; de nakijkzin alleen bij gesprekken en als het vinkje aan staat.
+function noticeBlock(hasConversations) {
+  let text = "Dit document is gegenereerd met AI en kan fouten bevatten.";
+  if (hasConversations && reviewConfirmed.checked) text += " De gesprekken zijn nagekeken door een persoon in de workshop.";
+  return { type: "notice", text };
 }
 
 function conversationBlocks(list) {
@@ -2902,6 +2905,7 @@ function blocksToMarkdown(blocks) {
     if (block.type === "h2") return "## " + block.text;
     if (block.type === "h3") return "### " + block.text;
     if (block.type === "turn") return "**" + block.speaker + "** (" + block.time + "): " + block.text;
+    if (block.type === "notice") return "> " + block.text;
     if (block.type === "markdown") return block.text.replace(/^(#{1,4}) /gm, "##$1 ");
     return block.text;
   }).join("\n\n").trim() + "\n";
@@ -2951,6 +2955,7 @@ async function blocksToPdf(blocks) {
     else if (block.type === "h2") write(block.text, { size: 15, style: "bold", color: blue, before: 14, after: 6 });
     else if (block.type === "h3") write(block.text, { size: 12.5, style: "bold", color: blue, before: 10, after: 2 });
     else if (block.type === "meta") write(block.text, { size: 9.5, color: [83, 83, 83], after: 6 });
+    else if (block.type === "notice") write(block.text, { size: 9.5, style: "italic", color: blue, after: 8 });
     else if (block.type === "turn") {
       write(block.speaker + "   " + block.time, { size: 9.5, style: "bold", color: blue, before: 4, after: 1 });
       write(block.text, { after: 4 });
@@ -2998,6 +3003,7 @@ async function downloadFiles() {
     for (const [index, file] of files.entries()) {
       const subtitle = file.conversations ? (file.usecase ? "" : " – gesprekken") : " – use case";
       const blocks = headerBlocks(subtitle);
+      blocks.push(noticeBlock(file.conversations));
       if (file.conversations) blocks.push(...conversationBlocks(selectedConversationList()));
       if (file.usecase) blocks.push(...usecaseBlocks());
       const blob = downloadFormat() === "pdf"
@@ -3067,6 +3073,7 @@ function showDownloadView() {
   conversationsSummary.textContent = "De transcriptie wordt lokaal gemaakt...";
   transcript.replaceChildren();
   includeUsecase.checked = true;
+  reviewConfirmed.checked = false;
   usecasePreview.hidden = true;
   toggleUsecasePreview.textContent = "Bekijk";
   toggleUsecasePreview.setAttribute("aria-expanded", "false");
